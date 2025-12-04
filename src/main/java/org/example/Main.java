@@ -22,5 +22,18 @@ public class Main {
         return wynik;
     }
 
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
+        System.out.println("Podaj tekst:");
+        String tekst = sc.nextLine();
+
+        System.out.println("Podaj klucz:");
+        int klucz = sc.nextInt();
+
+        String zaszyfrowany = szyfr(tekst, klucz);
+
+        System.out.print("Zaszyfrowany tekst: ");
+        System.out.println(zaszyfrowany);
+    }
 }
